@@ -1,0 +1,1088 @@
+[
+  {
+    "tempID": 1,
+    "title": "Phở Bò Hà Nội",
+    "description": "Món phở truyền thống hương vị đậm đà.",
+    "servings": 2,
+    "prepTime": 30,
+    "cookTime": 120,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "holder.mp4",
+    "categoryIds": [1, 5],
+    "tagIds": [10, 11],
+    "recipeIngredients": [
+      { "rawName": "Bánh phở", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Thịt bò", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ninh xương ống trong 2 tiếng.", "stepTime": 120, "hasImage": true },
+      { "stepNumber": 2, "description": "Trần bánh phở.", "stepTime": 5, "hasImage": false }
+    ]
+  },
+  {
+    "tempID": 2,
+    "title": "Trứng Chiên Cuộn",
+    "description": "Món ăn nhanh gọn cho bữa sáng.",
+    "servings": 1,
+    "prepTime": 5,
+    "cookTime": 10,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [2],
+    "tagIds": [12],
+    "recipeIngredients": [
+      { "rawName": "Trứng gà", "quantity": 2, "unit": "quả", "displayOrder": 1 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Đánh trứng và chiên.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 3,
+    "title": "Bún Chả Hà Nội",
+    "description": "Thịt nướng thơm lừng ăn kèm nước mắm chua ngọt.",
+    "servings": 2,
+    "prepTime": 45,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt ba chỉ", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bún tươi", "quantity": 500, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ướp thịt với hành tỏi, gia vị.", "stepTime": 30, "hasImage": true },
+      { "stepNumber": 2, "description": "Nướng thịt trên than hoa.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 4,
+    "title": "Cơm Tấm Sườn Bì Chả",
+    "description": "Món ăn đặc sản miền Nam với sườn nướng mật ong.",
+    "servings": 1,
+    "prepTime": 60,
+    "cookTime": 45,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Gạo tấm", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Sườn cốt lết", "quantity": 1, "unit": "miếng", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu cơm tấm bằng nồi hấp.", "stepTime": 30, "hasImage": false },
+      { "stepNumber": 2, "description": "Nướng sườn vàng đều hai mặt.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 5,
+    "title": "Gỏi Cuốn Tôm Thịt",
+    "description": "Món khai vị tươi mát với rau sống và tôm.",
+    "servings": 4,
+    "prepTime": 30,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bánh tráng", "quantity": 10, "unit": "cái", "displayOrder": 1 },
+      { "rawName": "Tôm tươi", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Luộc tôm và thịt ba chỉ.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Cuốn rau, bún, tôm thịt vào bánh tráng.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 6,
+    "title": "Bánh Mì Việt Nam",
+    "description": "Bánh mì kẹp thịt, pate và đồ chua.",
+    "servings": 1,
+    "prepTime": 15,
+    "cookTime": 5,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Ổ bánh mì", "quantity": 1, "unit": "cái", "displayOrder": 1 },
+      { "rawName": "Pate", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xẻ bánh mì và phết pate, bơ.", "stepTime": 2, "hasImage": true },
+      { "stepNumber": 2, "description": "Thêm nhân thịt và rau ngò.", "stepTime": 3, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 7,
+    "title": "Bò Kho",
+    "description": "Món bò hầm đậm đà ăn kèm bánh mì.",
+    "servings": 3,
+    "prepTime": 20,
+    "cookTime": 90,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1, 3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt nạm bò", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Cà rốt", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ướp bò với gia vị bò kho.", "stepTime": 30, "hasImage": false },
+      { "stepNumber": 2, "description": "Hầm bò với nước dừa cho mềm.", "stepTime": 60, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 8,
+    "title": "Canh Chua Cá Lóc",
+    "description": "Hương vị chua thanh từ me và dứa.",
+    "servings": 4,
+    "prepTime": 20,
+    "cookTime": 20,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cá lóc", "quantity": 1, "unit": "con", "displayOrder": 1 },
+      { "rawName": "Dứa (Thơm)", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu nước dùng me và dứa.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Cho cá vào nấu chín rồi thêm rau ngổ.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 9,
+    "title": "Thịt Kho Tàu",
+    "description": "Món ăn truyền thống ngày Tết.",
+    "servings": 4,
+    "prepTime": 15,
+    "cookTime": 60,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt ba rọi", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Trứng vịt", "quantity": 5, "unit": "quả", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Thắng nước màu từ đường.", "stepTime": 5, "hasImage": false },
+      { "stepNumber": 2, "description": "Kho thịt với nước dừa và trứng luộc.", "stepTime": 55, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 10,
+    "title": "Bún Bò Huế",
+    "description": "Món bún cay nồng đặc trưng miền Trung.",
+    "servings": 4,
+    "prepTime": 40,
+    "cookTime": 150,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bắp bò", "quantity": 400, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Mắm ruốc Huế", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Hầm xương bò và giò heo với sả.", "stepTime": 120, "hasImage": true },
+      { "stepNumber": 2, "description": "Pha mắm ruốc lọc lấy nước trong.", "stepTime": 10, "hasImage": false }
+    ]
+  },
+  {
+    "tempID": 11,
+    "title": "Mì Quảng",
+    "description": "Sợi mì dày, nước dùng xăm xắp.",
+    "servings": 2,
+    "prepTime": 30,
+    "cookTime": 40,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Mì Quảng tươi", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Tôm, thịt heo", "quantity": 300, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xào nhân tôm thịt đậm đà.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Trình bày kèm bánh đa và lạc rang.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 12,
+    "title": "Chả Giò (Nem Rán)",
+    "description": "Món chiên giòn rụm với nhân đa dạng.",
+    "servings": 4,
+    "prepTime": 40,
+    "cookTime": 20,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt băm", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bánh tráng đậu xanh", "quantity": 20, "unit": "cái", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Trộn nhân gồm thịt, mộc nhĩ, miến.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Cuốn và chiên ngập dầu.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 13,
+    "title": "Cá Kho Tộ",
+    "description": "Cá lóc hoặc cá hú kho trong tỏi đất.",
+    "servings": 2,
+    "prepTime": 15,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cá hú", "quantity": 400, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Nước mắm", "quantity": 50, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ướp cá với nước mắm và tiêu.", "stepTime": 15, "hasImage": false },
+      { "stepNumber": 2, "description": "Kho lửa nhỏ đến khi nước sệt lại.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 14,
+    "title": "Bún Đậu Mắm Tôm",
+    "description": "Món ăn đường phố nổi tiếng Hà Nội.",
+    "servings": 2,
+    "prepTime": 20,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1, 4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Đậu phụ", "quantity": 4, "unit": "miếng", "displayOrder": 1 },
+      { "rawName": "Mắm tôm", "quantity": 50, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chiên đậu phụ vàng giòn.", "stepTime": 10, "hasImage": true },
+      { "stepNumber": 2, "description": "Pha mắm tôm với chanh, đường, ớt.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 15,
+    "title": "Sườn Xào Chua Ngọt",
+    "description": "Sườn non thấm vị chua của giấm, ngọt của đường.",
+    "servings": 3,
+    "prepTime": 20,
+    "cookTime": 25,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Sườn non", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Cà chua", "quantity": 2, "unit": "quả", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chiên sơ sườn cho săn lại.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Sốt sườn với hỗn hợp mắm đường giấm.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 16,
+    "title": "Nộm Đu Đủ Bò Khô",
+    "description": "Món ăn vặt giòn sần sật.",
+    "servings": 2,
+    "prepTime": 25,
+    "cookTime": 0,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Đu đủ xanh", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Thịt bò khô", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Bào sợi đu đủ và cà rốt.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Trộn với nước mắm chua ngọt và bò khô.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 17,
+    "title": "Rau Muống Xào Tỏi",
+    "description": "Món rau dân dã, thơm nồng mùi tỏi.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 5,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Rau muống", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Tỏi", "quantity": 3, "unit": "củ", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nhặt rau và rửa sạch.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Xào rau với tỏi băm trên lửa lớn.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 18,
+    "title": "Gà Kho Gừng",
+    "description": "Ấm bụng ngày mưa với vị gừng cay nhẹ.",
+    "servings": 3,
+    "prepTime": 15,
+    "cookTime": 25,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt gà", "quantity": 600, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Gừng tươi", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chặt gà miếng vừa ăn, ướp gia vị.", "stepTime": 15, "hasImage": false },
+      { "stepNumber": 2, "description": "Kho gà với gừng thái sợi.", "stepTime": 25, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 19,
+    "title": "Bún Riêu Cua",
+    "description": "Nước dùng thanh mát từ gạch cua đồng.",
+    "servings": 4,
+    "prepTime": 50,
+    "cookTime": 40,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cua đồng xay", "quantity": 400, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bún tươi", "quantity": 1, "unit": "kg", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Lọc cua lấy nước, đun nhẹ để đóng váng.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Nấu nước dùng với cà chua và giấm bỗng.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 20,
+    "title": "Mực Xào Cần Tỏi",
+    "description": "Mực giòn ngọt kết hợp cần tây.",
+    "servings": 2,
+    "prepTime": 15,
+    "cookTime": 10,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Mực tươi", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Cần tây", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Sơ chế mực và khía hoa.", "stepTime": 10, "hasImage": true },
+      { "stepNumber": 2, "description": "Xào nhanh tay trên lửa lớn.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 21,
+    "title": "Canh Bí Đỏ Thịt Băm",
+    "description": "Món canh bổ dưỡng, dễ ăn cho trẻ nhỏ.",
+    "servings": 3,
+    "prepTime": 15,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bí đỏ", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Thịt heo băm", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xào thịt băm cho thơm.", "stepTime": 5, "hasImage": false },
+      { "stepNumber": 2, "description": "Cho bí đỏ và nước vào nấu nhừ.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 22,
+    "title": "Salad Ức Gà",
+    "description": "Món ăn giảm cân lành mạnh.",
+    "servings": 1,
+    "prepTime": 10,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Ức gà", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Xà lách", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Áp chảo hoặc luộc ức gà.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Trộn cùng rau và sốt mè rang.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 23,
+    "title": "Tôm Rang Muối",
+    "description": "Tôm giòn vỏ, đậm đà vị muối sả.",
+    "servings": 2,
+    "prepTime": 15,
+    "cookTime": 15,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Tôm sú", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bột muối rang", "quantity": 2, "unit": "muỗng", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chiên tôm vàng giòn.", "stepTime": 10, "hasImage": true },
+      { "stepNumber": 2, "description": "Xóc tôm với hỗn hợp muối và sả chiên.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 24,
+    "title": "Cháo Ếch Singapore",
+    "description": "Ếch kho đậm đà ăn kèm cháo trắng.",
+    "servings": 2,
+    "prepTime": 30,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1, 3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt ếch", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Gạo", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu cháo trắng nhừ.", "stepTime": 30, "hasImage": false },
+      { "stepNumber": 2, "description": "Kho ếch với hắc xì dầu và ớt khô.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 25,
+    "title": "Bánh Xèo Nam Bộ",
+    "description": "Bánh vàng giòn, nhân tôm thịt giá đỗ.",
+    "servings": 3,
+    "prepTime": 40,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1, 4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bột bánh xèo", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Tôm, thịt ba chỉ", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Pha bột với nước cốt dừa và hành lá.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Đổ bánh vào chảo nóng, thêm nhân và đậy nắp.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 26,
+    "title": "Mì Ý Carbonara",
+    "description": "Mì Ý sốt kem trứng và thịt xông khói.",
+    "servings": 1,
+    "prepTime": 10,
+    "cookTime": 15,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Mì Spaghetti", "quantity": 100, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Trứng gà", "quantity": 2, "unit": "quả", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Luộc mì chín tới.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Trộn mì nóng với hỗn hợp trứng và phô mai.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 27,
+    "title": "Thịt Bò Né",
+    "description": "Bò beefsteak kiểu Việt trên chảo gang.",
+    "servings": 1,
+    "prepTime": 15,
+    "cookTime": 10,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt bò thăn", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Trứng gà", "quantity": 1, "unit": "quả", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ướp bò với dầu hào và tỏi.", "stepTime": 15, "hasImage": false },
+      { "stepNumber": 2, "description": "Làm nóng chảo gang, cho bò và trứng vào.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 28,
+    "title": "Gà Chiên Nước Mắm",
+    "description": "Cánh gà giòn tan thấm vị mắm tỏi.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 20,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cánh gà", "quantity": 4, "unit": "cái", "displayOrder": 1 },
+      { "rawName": "Nước mắm", "quantity": 30, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chiên cánh gà vàng đều.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Đảo gà với sốt mắm đường.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 29,
+    "title": "Lẩu Thái Hải Sản",
+    "description": "Vị chua cay nồng nàn cho buổi tụ họp.",
+    "servings": 4,
+    "prepTime": 40,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Tôm, mực, nghêu", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Gói gia vị lẩu Thái", "quantity": 1, "unit": "gói", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu nước dùng với sả, riềng, lá chanh.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Cho hải sản và rau vào nhúng.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 30,
+    "title": "Đậu Hũ Tứ Xuyên",
+    "description": "Đậu hũ non sốt thịt băm cay nồng.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 15,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Đậu hũ non", "quantity": 2, "unit": "miếng", "displayOrder": 1 },
+      { "rawName": "Thịt băm", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xào thịt băm với sa tế và gia vị.", "stepTime": 5, "hasImage": false },
+      { "stepNumber": 2, "description": "Cho đậu hũ vào nấu nhẹ tay để không nát.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 31,
+    "title": "Bún Thịt Nướng",
+    "description": "Món ăn khô phổ biến với nước mắm chua ngọt.",
+    "servings": 1,
+    "prepTime": 30,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt heo", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bún tươi", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nướng thịt đã ướp sả tỏi.", "stepTime": 10, "hasImage": true },
+      { "stepNumber": 2, "description": "Xếp bún, rau, thịt và rưới mắm.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 32,
+    "title": "Cá Diêu Hồng Chiên Xù",
+    "description": "Cá chiên giòn rụm, cuốn bánh tráng.",
+    "servings": 3,
+    "prepTime": 20,
+    "cookTime": 20,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cá diêu hồng", "quantity": 1, "unit": "con", "displayOrder": 1 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Làm sạch cá và để ráo.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Chiên cá ngập dầu cho đến khi vàng giòn.", "stepTime": 15, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 33,
+    "title": "Nghêu Hấp Sả",
+    "description": "Món nhắm nhanh gọn, thơm mùi sả.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 10,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Nghêu tươi", "quantity": 1, "unit": "kg", "displayOrder": 1 },
+      { "rawName": "Sả", "quantity": 5, "unit": "nhánh", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ngâm nghêu cho sạch cát.", "stepTime": 30, "hasImage": false },
+      { "stepNumber": 2, "description": "Hấp nghêu với sả và ớt.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 34,
+    "title": "Cơm Rang Dương Châu",
+    "description": "Cơm rang đầy màu sắc với lạp xưởng và đậu hà lan.",
+    "servings": 2,
+    "prepTime": 15,
+    "cookTime": 15,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cơm nguội", "quantity": 2, "unit": "tô", "displayOrder": 1 },
+      { "rawName": "Lạp xưởng", "quantity": 1, "unit": "cây", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Thái hạt lựu các nguyên liệu phụ.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Rang cơm săn lại rồi cho nhân vào.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 35,
+    "title": "Gà Tần Thuốc Bắc",
+    "description": "Món ăn bài thuốc bổ dưỡng.",
+    "servings": 1,
+    "prepTime": 15,
+    "cookTime": 60,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Gà ác", "quantity": 1, "unit": "con", "displayOrder": 1 },
+      { "rawName": "Gói thuốc bắc", "quantity": 1, "unit": "gói", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Sơ chế gà và thuốc bắc.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Hầm cách thủy trong 1 tiếng.", "stepTime": 60, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 36,
+    "title": "Bánh Cuốn Nóng",
+    "description": "Bánh tráng mỏng ăn kèm chả quế.",
+    "servings": 2,
+    "prepTime": 30,
+    "cookTime": 20,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bột gạo", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Thịt băm, mộc nhĩ", "quantity": 150, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xào nhân thịt mộc nhĩ.", "stepTime": 10, "hasImage": false },
+      { "stepNumber": 2, "description": "Tráng bánh trên hơi nước nóng.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 37,
+    "title": "Vịt Quay Bắc Kinh",
+    "description": "Da vịt giòn, thịt mềm thơm đặc trưng.",
+    "servings": 4,
+    "prepTime": 120,
+    "cookTime": 60,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Vịt nguyên con", "quantity": 1, "unit": "con", "displayOrder": 1 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ướp vịt và phơi khô da.", "stepTime": 120, "hasImage": true },
+      { "stepNumber": 2, "description": "Quay vịt trong lò nhiệt độ cao.", "stepTime": 60, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 38,
+    "title": "Bún Ốc Hà Nội",
+    "description": "Vị chua thanh của giấm bỗng và ốc giòn.",
+    "servings": 2,
+    "prepTime": 40,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Ốc nhồi", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Giấm bỗng", "quantity": 50, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Luộc và khêu ốc.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Nấu nước dùng cà chua giấm bỗng.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 39,
+    "title": "Súp Cua",
+    "description": "Món khai vị nóng hổi giàu dinh dưỡng.",
+    "servings": 2,
+    "prepTime": 20,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt cua", "quantity": 100, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Bột năng", "quantity": 20, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu nước dùng xương gà.", "stepTime": 15, "hasImage": false },
+      { "stepNumber": 2, "description": "Cho cua vào và xuống bột năng tạo độ sệt.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 40,
+    "title": "Kimchi Cải Thảo",
+    "description": "Món muối truyền thống Hàn Quốc.",
+    "servings": 10,
+    "prepTime": 60,
+    "cookTime": 0,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cải thảo", "quantity": 2, "unit": "kg", "displayOrder": 1 },
+      { "rawName": "Bột ớt Hàn Quốc", "quantity": 100, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Ngâm cải thảo với muối cho héo.", "stepTime": 120, "hasImage": true },
+      { "stepNumber": 2, "description": "Phết sốt ớt vào từng lá cải.", "stepTime": 30, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 41,
+    "title": "Bò Nhúng Giấm",
+    "description": "Thịt bò mềm cuộn rau sống.",
+    "servings": 4,
+    "prepTime": 30,
+    "cookTime": 15,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt bò thăn", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Giấm gạo", "quantity": 100, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu nước dùng giấm cốt dừa sả.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Nhúng bò và cuốn bánh tráng.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 42,
+    "title": "Mì Trộn Muối Ớt",
+    "description": "Món ăn vặt cay nồng hấp dẫn.",
+    "servings": 1,
+    "prepTime": 10,
+    "cookTime": 10,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Mì tôm", "quantity": 1, "unit": "gói", "displayOrder": 1 },
+      { "rawName": "Tôm khô, bò viên", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Trụng mì và chuẩn bị sốt muối ớt.", "stepTime": 5, "hasImage": true },
+      { "stepNumber": 2, "description": "Trộn đều mì với các topping.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 43,
+    "title": "Chè Trôi Nước",
+    "description": "Viên trôi nước dẻo thơm gừng cốt dừa.",
+    "servings": 4,
+    "prepTime": 40,
+    "cookTime": 20,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [2],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bột nếp", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Đậu xanh cà vỏ", "quantity": 150, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Làm nhân đậu xanh và nặn viên.", "stepTime": 30, "hasImage": true },
+      { "stepNumber": 2, "description": "Luộc viên bột và nấu nước đường gừng.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 44,
+    "title": "Bánh Bèo Chén",
+    "description": "Đặc sản miền Trung với tôm cháy.",
+    "servings": 3,
+    "prepTime": 30,
+    "cookTime": 20,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [1, 4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Bột gạo", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Tôm khô", "quantity": 50, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Đổ bột vào chén nhỏ và hấp.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Rắc tôm cháy và mỡ hành lên trên.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 45,
+    "title": "Cánh Gà Buffalo",
+    "description": "Món gà cay kiểu Mỹ.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 20,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Cánh gà", "quantity": 500, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Sốt cay Buffalo", "quantity": 100, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Chiên hoặc nướng gà cho giòn.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Xóc gà với sốt cay.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 46,
+    "title": "Thịt Heo Quay",
+    "description": "Da giòn tan như bánh quy.",
+    "servings": 4,
+    "prepTime": 30,
+    "cookTime": 60,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt ba chỉ", "quantity": 1, "unit": "kg", "displayOrder": 1 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xăm da và xát muối, giấm.", "stepTime": 20, "hasImage": true },
+      { "stepNumber": 2, "description": "Nướng trong nồi chiên không dầu.", "stepTime": 45, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 47,
+    "title": "Canh Khổ Qua Nhồi Thịt",
+    "description": "Món canh giải nhiệt hiệu quả.",
+    "servings": 3,
+    "prepTime": 20,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [5],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Khổ qua", "quantity": 3, "unit": "trái", "displayOrder": 1 },
+      { "rawName": "Thịt heo băm", "quantity": 200, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Bỏ ruột khổ qua và nhồi thịt.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Hầm trong nước dùng xương.", "stepTime": 30, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 48,
+    "title": "Tôm Rim Mặn Ngọt",
+    "description": "Món mặn cực kỳ đưa cơm.",
+    "servings": 2,
+    "prepTime": 10,
+    "cookTime": 15,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Tôm đất", "quantity": 300, "unit": "g", "displayOrder": 1 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xào tôm với tỏi băm.", "stepTime": 5, "hasImage": false },
+      { "stepNumber": 2, "description": "Rim với nước mắm đường đến khi cạn.", "stepTime": 10, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 49,
+    "title": "Gỏi Gà Bắp Cải",
+    "description": "Gà xé phay trộn bắp cải chua ngọt.",
+    "servings": 3,
+    "prepTime": 20,
+    "cookTime": 20,
+    "difficulty": "EASY",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [4],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Gà luộc", "quantity": 1, "unit": "con", "displayOrder": 1 },
+      { "rawName": "Bắp cải", "quantity": 300, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Xé nhỏ gà và thái sợi bắp cải.", "stepTime": 15, "hasImage": true },
+      { "stepNumber": 2, "description": "Trộn với nước mắm chanh tỏi ớt.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 50,
+    "title": "Sushi Cá Hồi",
+    "description": "Món ăn tinh tế từ Nhật Bản.",
+    "servings": 2,
+    "prepTime": 40,
+    "cookTime": 20,
+    "difficulty": "HARD",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Gạo Nhật", "quantity": 200, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Cá hồi tươi", "quantity": 150, "unit": "g", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Nấu cơm và trộn giấm sushi.", "stepTime": 30, "hasImage": false },
+      { "stepNumber": 2, "description": "Thái cá và nắm cơm.", "stepTime": 20, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 51,
+    "title": "Bò Lúc Lắc",
+    "description": "Thịt bò mềm mại, ăn kèm khoai tây chiên.",
+    "servings": 2,
+    "prepTime": 15,
+    "cookTime": 10,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [3],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Thịt bò thăn", "quantity": 300, "unit": "g", "displayOrder": 1 },
+      { "rawName": "Ớt chuông", "quantity": 1, "unit": "quả", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Cắt bò khối vuông, ướp gia vị.", "stepTime": 15, "hasImage": false },
+      { "stepNumber": 2, "description": "Áp chảo lửa lớn thật nhanh.", "stepTime": 5, "hasImage": true }
+    ]
+  },
+  {
+    "tempID": 52,
+    "title": "Bánh Flan",
+    "description": "Món tráng miệng ngọt ngào từ trứng sữa.",
+    "servings": 6,
+    "prepTime": 15,
+    "cookTime": 30,
+    "difficulty": "MEDIUM",
+    "scope": "PUBLIC",
+    "videoUrl": "",
+    "categoryIds": [2],
+    "tagIds": [],
+    "recipeIngredients": [
+      { "rawName": "Trứng gà", "quantity": 5, "unit": "quả", "displayOrder": 1 },
+      { "rawName": "Sữa tươi", "quantity": 500, "unit": "ml", "displayOrder": 2 }
+    ],
+    "steps": [
+      { "stepNumber": 1, "description": "Làm caramen từ đường.", "stepTime": 10, "hasImage": true },
+      { "stepNumber": 2, "description": "Hấp hỗn hợp trứng sữa lửa nhỏ.", "stepTime": 30, "hasImage": true }
+    ]
+  }
+]

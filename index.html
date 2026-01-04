@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>L'Élite Culinaire | Chef Terminal v2.5</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="menu-container">
+        <header class="main-header">
+            <div class="header-decor">✦ ✦ ✦</div>
+            <h1>L'Élite Culinaire</h1>
+            <p class="subtitle">ULTIMATE MULTI-PUBLISH DASHBOARD</p>
+            <div class="gold-line"></div>
+        </header>
+
+        <div class="top-dashboard">
+            <section class="glass auth-box">
+                <h3 class="gold-label">AUTHENTICATION</h3>
+                <div class="auth-grid">
+                    <input type="email" id="login-email" placeholder="Email">
+                    <input type="password" id="login-pass" placeholder="Password">
+                    <button class="btn-primary" onclick="handleLogin()">LOGIN</button>
+                </div>
+                <input type="text" id="jwtToken" class="custom-input" placeholder="Bearer Token...">
+            </section>
+
+            <section class="glass holder-box">
+                <h3 class="gold-label">GLOBAL RESOURCE REGISTRY</h3>
+                <div class="holder-grid-large">
+                    <div class="h-unit-large">
+                        <div class="large-p">
+                            <video id="global-v-p" controls style="display:none"></video>
+                            <span class="p-hint" id="hint-v">VIDEO HOLDER (SERVER-SIDE)</span>
+                        </div>
+                        <div class="h-controls">
+                            <input type="file" id="customHolderVid" accept="video/*" onchange="previewMedia(this, 'global-v-p', 'hint-v')">
+                            <button class="btn-sm gold-bg" onclick="uploadGlobalMedia('vid')">1. REGISTER VIDEO TO BE</button>
+                            <div id="be-vid-path" class="path-display">Path: Not uploaded</div>
+                        </div>
+                    </div>
+                    <div class="h-unit-large">
+                        <div class="large-p">
+                            <img id="global-i-p" style="display:none">
+                            <span class="p-hint" id="hint-i">IMAGE HOLDER (LOCAL SOURCE)</span>
+                        </div>
+                        <div class="h-controls">
+                            <input type="file" id="customHolderImg" accept="image/*" onchange="previewMedia(this, 'global-i-p', 'hint-i')">
+                            <p class="path-display">Status: Image ready for local usage</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="action-bar">
+            <button id="loadBtn" class="btn-primary main-btn">SYNC LOCAL ARCHIVE</button>
+            <button id="publishAllBtn" class="btn-primary main-btn bulk-btn">PUBLISH ALL QUEUED</button>
+        </div>
+
+        <main id="recipeList"></main>
+    </div>
+
+    <div id="log-window" class="floating-log glass">
+        <div id="log-header" class="log-header">
+            <span class="log-title">✦ SYSTEM TELEMETRY</span>
+            <div class="log-controls">
+                <button onclick="toggleLog()" id="log-min-btn">_</button>
+            </div>
+        </div>
+        <div id="log-body" class="log-body">
+            <div id="logOutput"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
